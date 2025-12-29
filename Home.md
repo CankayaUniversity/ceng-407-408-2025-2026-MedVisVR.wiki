@@ -23,45 +23,18 @@ through moving, rotating, and scaling the model, as well as real-time virtual sl
 <h3>Literature & Related Work</h3>
 <ul>
   <li>
-    <a href="https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Ceng407_Literature_Review.pdf">
-      Ceng407_Literature_Review.pdf
-    </a>
+     [[LITERATURE REVIEW]]
   </li>
 </ul>
 
 <h3>Dataset Description & Preprocessing</h3>
 <ul>
   <li>
-    <a href="https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Dataset_Description_%26_Preprocessing_MedVisVR.pdf">
-      Dataset_Description_&_Preprocessing_MedVisVR.pdf
-    </a>
-  </li>
-</ul>
-
-<h3>Methodology</h3>
-<ul>
-  <li>
-    <a href="https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Ceng407_Methodology_Report.pdf">
-      Ceng407_Methodology_Report.pdf
-    </a>
-  </li>
-</ul>
-
-<h3>Literature & Related Work with Wiki</h3>
-<ul>
-  <li>
-     [[LITERATURE REVIEW]]
-  </li>
-</ul>
-
-<h3>Dataset Description & Preprocessing with Wiki</h3>
-<ul>
-  <li>
      [[Dataset Description & Preprocessing]]
   </li>
 </ul>
 
-<h3>Methodology with Wiki</h3>
+<h3>Methodology</h3>
 <ul>
   <li>
      [[Methodology]]
