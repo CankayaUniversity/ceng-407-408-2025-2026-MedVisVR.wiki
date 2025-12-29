@@ -100,9 +100,9 @@ Patient Education: Allows the surgeon to demonstrate the procedure to the patien
 
 The successful development of this system is anticipated to:
 
-• Increase Spatial Comprehension in both educational and clinical settings.
-• Support Decision-Making Processes for complex surgeries.
-• Reduce the Cognitive Load typically associated with mentally reconstructing 3D anatomy from 2D images.
+- Increase Spatial Comprehension in both educational and clinical settings.
+- Support Decision-Making Processes for complex surgeries.
+- Reduce the Cognitive Load typically associated with mentally reconstructing 3D anatomy from 2D images.
 
 ---
 
@@ -134,9 +134,9 @@ Comprehensive meta-analyses examining the effectiveness of VR/AR across health e
 
 The common limitations of the studies in this area are summarized as follows:
 
-• Most studies have small sample sizes and are single-center [1] – [9].
-• Long-term knowledge retention and transfer to real clinical performance have been rarely measured [10], [11].
-• The VR content used mostly consists of generalized, non-patient-specific anatomy models; the use of personalized brain models based on MR/CT is highly limited.
+- Most studies have small sample sizes and are single-center [1] – [9].
+- Long-term knowledge retention and transfer to real clinical performance have been rarely measured [10], [11].
+- The VR content used mostly consists of generalized, non-patient-specific anatomy models; the use of personalized brain models based on MR/CT is highly limited.
 
 ---
 
@@ -162,9 +162,9 @@ The most significant problem with fully supervised deep learning methods is thei
 
 ### C. Limitations
 
-• Most models operate in off-line, research environments; real-time or VR/MR integration generally remains at a hypothetical level [5] – [13].
-• Issues concerning generalizability, robustness, explainability, and regulation (CE/FDA, etc.) for clinical use are still significant barriers.
-• The majority of studies focus only on the tumor region; integrated segmentation of vascular structures, functional areas (e.g., motor cortex), and white matter tracts is limited.
+- Most models operate in off-line, research environments; real-time or VR/MR integration generally remains at a hypothetical level [5] – [13].
+- Issues concerning generalizability, robustness, explainability, and regulation (CE/FDA, etc.) for clinical use are still significant barriers.
+- The majority of studies focus only on the tumor region; integrated segmentation of vascular structures, functional areas (e.g., motor cortex), and white matter tracts is limited.
 
 ---
 
@@ -200,12 +200,12 @@ The studies reviewed in the literature utilize different evaluation metrics acco
 
 In segmentation research aiming for the automatic extraction of tumors or anatomical structures from MR images, quantitative metrics are widely used to measure accuracy.
 
-• Dice Similarity Coefficient (DSC): It is the most commonly used metric to measure segmentation accuracy. It takes a value between 0 and 1, where 1 indicates ideal agreement.
-• Intersection over Union (IoU / Jaccard Index): It measures the ratio of intersection to union between the predicted region and the ground truth annotation.
-• Sensitivity / Recall: Indicates how well the model can capture positive classes such as a tumor.
-• Specificity: Evaluates whether normal tissue is correctly preserved without false positive classification.
-• Hausdorff Distance (HD95): Measures how close the segmentation boundaries are to the true boundary; this is especially important in preparation for surgery.
-• Voxel-wise Accuracy: Gives the rate of correct classification for every single pixel; it summarizes the global accuracy.
+- Dice Similarity Coefficient (DSC): It is the most commonly used metric to measure segmentation accuracy. It takes a value between 0 and 1, where 1 indicates ideal agreement.
+- Intersection over Union (IoU / Jaccard Index): It measures the ratio of intersection to union between the predicted region and the ground truth annotation.
+- Sensitivity / Recall: Indicates how well the model can capture positive classes such as a tumor.
+- Specificity: Evaluates whether normal tissue is correctly preserved without false positive classification.
+- Hausdorff Distance (HD95): Measures how close the segmentation boundaries are to the true boundary; this is especially important in preparation for surgery.
+- Voxel-wise Accuracy: Gives the rate of correct classification for every single pixel; it summarizes the global accuracy.
 
 These metrics establish a common language for comparing deep learning models; furthermore, they allow for the detailed analysis of performance across sub-structures such as the brain tumor, edema, or the contrast-enhancing region.
 
@@ -215,11 +215,11 @@ These metrics establish a common language for comparing deep learning models; fu
 
 VR/MR-based educational research is mostly evaluated through learning outcomes, user experience, and performance improvement.
 
-• Student achievement scores (pre-test / post-test): This is the fundamental criterion used to measure the effect of VR training on knowledge gain.
-• Spatial awareness scales: Measures the student's level of understanding of 3D relationships.
-• System Usability Scale (SUS): Evaluates the user experience of the VR application in terms of accessibility, usability, and ergonomics.
-• Self-efficacy and satisfaction surveys: Measures the student's self-confidence, motivation, and attitude toward the application.
-• Task completion time: Indicates how efficiently the participant can complete a specific clinical task within the VR environment.
+- Student achievement scores (pre-test / post-test): This is the fundamental criterion used to measure the effect of VR training on knowledge gain.
+- Spatial awareness scales: Measures the student's level of understanding of 3D relationships.
+- System Usability Scale (SUS): Evaluates the user experience of the VR application in terms of accessibility, usability, and ergonomics.
+- Self-efficacy and satisfaction surveys: Measures the student's self-confidence, motivation, and attitude toward the application.
+- Task completion time: Indicates how efficiently the participant can complete a specific clinical task within the VR environment.
 
 These criteria are used to objectively compare how VR/MR-supported education affects learning performance compared to traditional methods.
 
@@ -229,11 +229,11 @@ These criteria are used to objectively compare how VR/MR-supported education aff
 
 Patient-specific models used in surgical planning are evaluated not only as a visual tool but also in terms of measurable clinical outcomes.
 
-• Anatomical Accuracy (measurement error – mm): Evaluates the difference between the produced 3D model and the true anatomical structure; this is of critical importance in skull base surgery.
-• Reduction in surgical time: The contribution of VR-supported planning to the duration of the operation is measured.
-• Planning Accuracy: The accuracy of the approach chosen by the surgeon, the craniotomy site, and the navigation path is evaluated.
-• Error rate / Deviation from critical structures: Shows whether model-supported planning reduces risks.
-• Surgeon satisfaction and ease of use: This is one of the most critical subjective metrics that determines clinical applicability.
+- Anatomical Accuracy (measurement error – mm): Evaluates the difference between the produced 3D model and the true anatomical structure; this is of critical importance in skull base surgery.
+- Reduction in surgical time: The contribution of VR-supported planning to the duration of the operation is measured.
+- Planning Accuracy: The accuracy of the approach chosen by the surgeon, the craniotomy site, and the navigation path is evaluated.
+- Error rate / Deviation from critical structures: Shows whether model-supported planning reduces risks.
+- Surgeon satisfaction and ease of use: This is one of the most critical subjective metrics that determines clinical applicability.
 
 These criteria are used to demonstrate the aspects in which VR/MR-based surgical planning and patient communication approaches provide an advantage compared to traditional 2D image review methods.
 
