@@ -215,21 +215,21 @@ computational efficiency.
 <p>Method: Center-of-Mass Alignment</p>
 <p>
 The alignment process is based on computing and matching the centers of mass (CoM) of both the
-tumor and the brain prototype:
-Step 1 - Compute Brain Center:
-brain_center = center_of_mass(brain_tissue)
-This calculates the geometric center of the brain prototype by averaging the coordinates of all brain
-tissue voxels.
-Step 2 - Compute Tumor Center:
-tumor_center = center_of_mass(tumor_mask)
-This determines the geometric center of the segmented tumor volume.
-Step 3 - Calculate Shift Vector:
-shift_vector = brain_center - tumor_center
-The shift vector represents the translation needed to move the tumor from its original position to
-the center of the prototype brain.
-Step 4 - Apply Rigid Transformation:
-aligned_mask = shift(tumor_mask, shift_vector)
-The tumor mask is translated using the shift vector, maintaining its original shape and internal
+tumor and the brain prototype:</p>
+<p>Step 1 - Compute Brain Center:</p>
+<pre>brain_center = center_of_mass(brain_tissue)</pre>
+<p>This calculates the geometric center of the brain prototype by averaging the coordinates of all brain
+tissue voxels.</p>
+<p>Step 2 - Compute Tumor Center:</p>
+<pre>tumor_center = center_of_mass(tumor_mask)</pre>
+<p>This determines the geometric center of the segmented tumor volume.</p>
+<p>Step 3 - Calculate Shift Vector:</p>
+<pre>shift_vector = brain_center - tumor_center</pre>
+<p>The shift vector represents the translation needed to move the tumor from its original position to
+the center of the prototype brain.</p>
+<p>Step 4 - Apply Rigid Transformation:</p>
+<pre>aligned_mask = shift(tumor_mask, shift_vector)</pre>
+<p>The tumor mask is translated using the shift vector, maintaining its original shape and internal
 structure.
 </p>
 
