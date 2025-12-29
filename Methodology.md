@@ -344,7 +344,9 @@ scales capture both fine-detail infiltration (small σ) and broader transition z
 producing visually convincing and biologically plausible results.</p>
 
 <h4>2.7.2 Figure Example (Segmentation Presentation)</h4>
-![Figure 1](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/methodology_photo1.png) 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/methodology_photo1.png)
+
 
 <hr>
 
@@ -393,7 +395,9 @@ Native NIfTI Support: The plugin includes built-in importers for NIfTI-1 format 
 which is the output format from our processing pipeline. This eliminates the need for manual format
 conversion and allows direct loading of the composite brain volumes generated in Part I.
 </p>
-<!-- IMAGE -->
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/methodology_photo2.png)
+
 
 <p>
 Multiple Rendering Modes: The plugin supports three primary rendering techniques that can be
@@ -404,20 +408,23 @@ toggled in real-time:
 color and opacity, enabling detailed visualization of different tissue types and tumor regions.</li>
 </ul>
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/methodology_photo3.png)
 
-<!-- IMAGE -->
 
 <ul>
   <li>Maximum Intensity Projection (MIP): Projects the maximum intensity along each ray, useful
 for highlighting bright structures like contrast-enhanced tumors.</li>
 </ul>
-<!-- IMAGE -->
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/methodology_photo4.png)
+
 <ul>
   <li>Isosurface Rendering: Renders surfaces at specific intensity thresholds, similar to traditional
 mesh-based rendering but computed directly from volume data.</li>
 </ul>
 
-<!-- IMAGE -->
+![](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/methodology_photo5.png)
+
 
 <p>
 Transfer Function Editor: Interactive editors for both 1D and 2D transfer functions allow real-time
@@ -427,7 +434,8 @@ gradient magnitude to distinguish surfaces from homogeneous regions. This enable
 control over how tumor sub-regions appear in the visualization.
 </p>
 
-<!-- IMAGE -->
+![](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/methodology_photo6.png)
+
 
 <p>
 VR Compatibility: The plugin is fully compatible with Unity's XR framework and has been tested
@@ -488,7 +496,9 @@ component</li>
 </ol>
 
 <h4>3.2.4 Figure Example (Scene Image)</h4>
-<!-- IMAGE -->
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/methodology_photo7.png)
+
 
 <h3>3.3 Meta Quest 3 VR Implementation</h3>
 <p>
@@ -603,7 +613,8 @@ Stage 1: Tumor Extraction (nnU-Net)</p>
 
 
 <h4>4.1.1 Pipeline Flowchart</h4>
-<!-- IMAGE -->
+![](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/methodology_photo8.png)
+
 <ul>
    <li>Start: The workflow begins here.</li>
    <li>Load .nii brain MRI dataset: The system loads the raw medical brain scans in the NIfTI
