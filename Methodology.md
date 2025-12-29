@@ -322,6 +322,10 @@ Different tumor sub-regions are enhanced with varying intensities to reflect the
 characteristics and improve visual discrimination:
 </p>
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/methodology_photo9.png)
+
+
+
 <h4>2.6.2 Justification</h4>
 <p>The extreme contrast (4x maximum intensity for enhancing tumor) ensures that tumor regions are
 clearly distinguishable in volume rendering, mimicking the appearance of contrast-enhanced MRI
