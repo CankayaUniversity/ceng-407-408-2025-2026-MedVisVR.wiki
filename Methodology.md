@@ -344,7 +344,7 @@ scales capture both fine-detail infiltration (small σ) and broader transition z
 producing visually convincing and biologically plausible results.</p>
 
 <h4>2.7.2 Figure Example (Segmentation Presentation)</h4>
-<!-- IMAGE -->
+![Figure 1](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/methodology_photo1) 
 
 <hr>
 
