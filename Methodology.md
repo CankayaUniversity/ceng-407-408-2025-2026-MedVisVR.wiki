@@ -35,7 +35,6 @@ and surrounding brain structures. The advent of Virtual Reality (VR) technology 
 transformative opportunity to visualize and interact with medical imaging data in ways that closely
 mirror the actual anatomical reality.
 </p>
-
 <p>
 The BraTS (Brain Tumor Segmentation) Challenge has established itself as the premier benchmark
 for evaluating brain tumor segmentation algorithms. The BraTS2020 dataset provides multi-
@@ -43,6 +42,7 @@ parametric MRI scans including T1-weighted, T1-weighted with contrast enhancemen
 weighted, and FLAIR sequences, along with expert-annotated tumor segmentation masks
 distinguishing between different tumor sub-regions.
 </p>
+
 
 <h2>1.2 Project Objectives</h2>
 <p>
@@ -56,6 +56,7 @@ This project aims to develop an end-to-end pipeline that:
 </ul>
 
 <h2>1.3 Significance</h2>
+<p>The proposed system offers several significant advantages over traditional visualization methods:</p>
 <p>
 Enhanced Spatial Understanding: VR enables clinicians to perceive tumor location, size, and
 relationship to critical brain structures in true 3D space, improving surgical planning and risk
@@ -84,6 +85,7 @@ The BraTS2020 dataset serves as the foundation for our tumor segmentation compon
 dataset contains multi-institutional, multi-parametric MRI scans of glioblastoma and lower-grade
 glioma patients.
 </p>
+<p>Dataset Characteristics:</p>
 <ul>
   <li>Imaging Modalities: Four MRI sequences per patient (T1, T1ce, T2, FLAIR)</li>
   <li>Volume Dimensions: 240×240×155 voxels</li>
@@ -129,10 +131,10 @@ processing steps include:
 Data Preparation:
 </p>
 <ul>
-  <li>Loading of all four MRI sequences</li>
-  <li>Z-score normalization</li>
-  <li>Resampling</li>
-  <li>Padding/Cropping</li>
+  <li>Loading of all four MRI sequences (FLAIR, T1, T1ce, T2) from the BraTS validation set</li>
+  <li>Intensity normalization: Z-score normalization per modality to standardize intensity distributions</li>
+  <li>Resampling: Ensuring consistent voxel spacing across all modalities</li>
+  <li>Padding/Cropping: Adjusting volumes to network-compatible dimensions</li>
 </ul>
 
 <h4>2.2.3 Inference and Output</h4>
