@@ -50,14 +50,34 @@ through moving, rotating, and scaling the model, as well as real-time virtual sl
 <hr>
 
 <h3>Advisor</h3>
-<p><strong>Gül Tokdemir</strong></p>
+<p><strong>Assoc. Prof. Dr. Gül Tokdemir</strong></p>
 
 <hr>
 
 <h3>Team Members</h3>
-<ul>
-  <li>202111012 – Alperen Berke Çetinkaya</li>
-  <li>202211052 – Muhammed Yusuf Özcan</li>
-  <li>202211011 – Sezer Ataş</li>
-  <li>202211061 – Mete Serpil</li>
-</ul>
+<table>
+  <thead>
+    <tr>
+      <th>Student Number</th>
+      <th>Team Member</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>202111012</td>
+      <td>Alperen Berke Çetinkaya</td>
+    </tr>
+    <tr>
+      <td>202211052</td>
+      <td>Muhammed Yusuf Özcan</td>
+    </tr>
+    <tr>
+      <td>202211011</td>
+      <td>Sezer Ataş</td>
+    </tr>
+    <tr>
+      <td>202211061</td>
+      <td>Mete Serpil</td>
+    </tr>
+  </tbody>
+</table>
