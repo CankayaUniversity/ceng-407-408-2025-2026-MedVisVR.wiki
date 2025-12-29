@@ -61,10 +61,10 @@ through moving, rotating, and scaling the model, as well as real-time virtual sl
   </li>
 </ul>
 
-<h3>METHODOLOGY REPORT with Wiki</h3>
+<h3>Methodology with Wiki</h3>
 <ul>
   <li>
-     [[METHODOLOGY REPORT]]
+     [[Methodology]]
   </li>
 </ul>
 
