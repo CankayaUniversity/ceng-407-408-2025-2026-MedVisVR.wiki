@@ -44,7 +44,7 @@ through moving, rotating, and scaling the model, as well as real-time virtual sl
 <h3>Final Report</h3>
 <ul>
   <li>
-     <a href="https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Final_report.pdf">Download Final Report (PDF)</a>
+     <a href="https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Final_report.pdf">Final Report (PDF)</a>
   </li>
 </ul>
 
