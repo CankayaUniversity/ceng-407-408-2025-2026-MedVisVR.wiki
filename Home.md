@@ -24,6 +24,19 @@ Developed using the Unity 3D game engine, the simulation provides advanced inter
 
 ---
 
+### Key Features
+
+| | Feature | Description |
+| :---: | :--- | :--- |
+| 🧠 | **3D Segmentation** | nnU-Net based, patient-specific organ and lesion masks from MRI / CT |
+| 📐 | **Quantitative Metrics** | Lesion volume, count, maximum diameter and atlas-backed localization |
+| 🥽 | **Immersive VR / AR** | Volume rendering on Meta Quest 3 with real-time virtual slicing |
+| 💬 | **Clinical Q&A** | Evidence-linked answers from a locally hosted language model |
+| 📄 | **Structured Reports** | Automatically generated, traceable clinical report drafts |
+| 🔒 | **Fully Offline** | All processing runs locally — no cloud transfer of patient data |
+
+---
+
 ### System Pipeline
 
 <div align="center">
@@ -33,6 +46,26 @@ Developed using the Unity 3D game engine, the simulation provides advanced inter
 </div>
 
 The Carvis workflow connects seven modular components — from raw medical scan to immersive VR rendering. After mask validation, the pipeline branches into anatomical localization and clinical Q&A, which are merged into a hybrid report before being delivered to the XR layer. For a detailed walkthrough of each component, see [3. Methodology](3.-Methodology).
+
+---
+
+### Tech Stack
+
+<div align="center">
+
+**Desktop & Backend**
+
+![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Electron](https://img.shields.io/badge/Electron-2C2E3B?style=flat-square&logo=electron&logoColor=9FEAF9) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+**AI & Segmentation**
+
+![nnU-Net](https://img.shields.io/badge/nnU--Net_v2-EE4C2C?style=flat-square) ![SimpleITK](https://img.shields.io/badge/SimpleITK-FF6F00?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Qwen 2.5](https://img.shields.io/badge/Qwen_2.5-615CED?style=flat-square) ![llama.cpp](https://img.shields.io/badge/llama.cpp-1C1C1C?style=flat-square)
+
+**XR / Visualization**
+
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white) ![Meta Quest 3](https://img.shields.io/badge/Meta_Quest_3-0467DF?style=flat-square&logo=meta&logoColor=white)
+
+</div>
 
 ---
 
