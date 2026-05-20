@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/cankaya-logo.png" alt="Çankaya Üniversitesi" width="160"/>
+<img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/cankaya-logo.png" alt="Çankaya Üniversitesi" width="160"/>
 
 # FINAL REPORT
 
@@ -432,9 +432,9 @@ Three custom transfer functions were implemented based on 3D Slicer's preset lib
 
 <div align="center">
 
-<img src="images/tf-render-1.png" alt="Transfer function render 1" width="45%"/> <img src="images/tf-render-2.png" alt="Transfer function render 2" width="45%"/>
+<img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/tf-render-1.png" alt="Transfer function render 1" width="45%"/> <img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/tf-render-2.png" alt="Transfer function render 2" width="45%"/>
 
-<img src="images/tf-render-3.png" alt="Transfer function render 3" width="45%"/> <img src="images/tf-render-4.png" alt="Transfer function render 4" width="45%"/>
+<img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/tf-render-3.png" alt="Transfer function render 3" width="45%"/> <img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/tf-render-4.png" alt="Transfer function render 4" width="45%"/>
 
 </div>
 
@@ -553,7 +553,7 @@ Renders the volume simultaneously across three anatomical planes (axial, coronal
 
 <div align="center">
 
-<img src="images/viewer-slices.png" alt="SLICES view" width="80%"/>
+<img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/viewer-slices.png" alt="SLICES view" width="80%"/>
 
 </div>
 
@@ -563,7 +563,7 @@ Renders an interactive three-dimensional mesh of the segmented structures. Each 
 
 <div align="center">
 
-<img src="images/viewer-3dmodel.png" alt="3D MODEL view" width="80%"/>
+<img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/viewer-3dmodel.png" alt="3D MODEL view" width="80%"/>
 
 </div>
 
@@ -573,7 +573,7 @@ Renders the full scan as a volume render composited with the segmentation mask o
 
 <div align="center">
 
-<img src="images/viewer-volume.png" alt="VOLUME view" width="80%"/>
+<img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/viewer-volume.png" alt="VOLUME view" width="80%"/>
 
 </div>
 
@@ -587,9 +587,9 @@ Accepts four co-registered modalities (T1, T1ce, T2, and FLAIR) stacked into a m
 
 <div align="center">
 
-<img src="images/brain-slices.png" alt="Brain MRI segmentation – slices" width="80%"/>
+<img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/brain-slices.png" alt="Brain MRI segmentation – slices" width="80%"/>
 
-<img src="images/brain-3dmodel.png" alt="Brain MRI segmentation – 3D model" width="80%"/>
+<img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/brain-3dmodel.png" alt="Brain MRI segmentation – 3D model" width="80%"/>
 
 </div>
 
@@ -625,7 +625,7 @@ Scans every generated answer for disallowed claim patterns before it is shown to
 
 <div align="center">
 
-<img src="images/clinical-qa.png" alt="Clinical Q&A view" width="80%"/>
+<img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/clinical-qa.png" alt="Clinical Q&A view" width="80%"/>
 
 </div>
 
@@ -637,7 +637,7 @@ Clinical Context, Limitations, and Disclaimer are assembled deterministically fr
 
 <div align="center">
 
-<img src="images/report.png" alt="Report view" width="80%"/>
+<img src="https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/images/report.png" alt="Report view" width="80%"/>
 
 </div>
 
