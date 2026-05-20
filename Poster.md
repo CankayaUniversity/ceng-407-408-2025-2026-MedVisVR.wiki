@@ -1,6 +1,6 @@
 # Poster
 
-![CARVIS Project Poster](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/documents/poster-full.png)
+![CARVIS Project Poster](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/poster-full.png)
 
 ---
 
@@ -26,7 +26,7 @@ CARVIS is an offline platform that enables the generation and examination of pat
 
 The CARVIS pipeline runs end to end on a single offline machine. A NIfTI or CT case goes through nnU-Net inference and segmentation, then lesion metrics and a region map are computed, a structured report is drafted, and the final result is rendered in 3D on Meta Quest 3.
 
-![Figure 5. System Workflow.](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/documents/system-workflow.jpg)
+![Figure 5. System Workflow.](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/system-workflow.jpg)
 
 *Figure 5. System Workflow.*
 
@@ -55,31 +55,31 @@ We thank our advisor Gül Tokdemir for her guidance and the Çankaya University 
 
 ## Figures
 
-![Figure 1](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/documents/mri-ct-tumor-viewers.png)
+![Figure 1](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/mri-ct-tumor-viewers.png)
 
 *Figure 1. Brain MRI and liver CT viewers with tumor overlays.*
 
-![Figure 2](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/documents/carvis-xr-demo.png)
+![Figure 2](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/carvis-xr-demo.png)
 
 *Figure 2. CARVIS XR demo.*
 
-![Figure 3](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/documents/lung-tumor-3d-mesh-ct.png)
+![Figure 3](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/lung-tumor-3d-mesh-ct.png)
 
 *Figure 3. 3D mesh and CT viewers of lung tumor.*
 
-![Figure 4](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/documents/clinical-report-references.png)
+![Figure 4](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/clinical-report-references.png)
 
 *Figure 4. Clinical report with evidence-based references.*
 
-![Figure 5](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/documents/system-workflow.jpg)
+![Figure 5](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/system-workflow.jpg)
 
 *Figure 5. System Workflow.*
 
-![Figure 6](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/documents/quest3-xr-slicing-plane.png)
+![Figure 6](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/quest3-xr-slicing-plane.png)
 
 *Figure 6. Meta Quest 3 XR view with slicing plane.*
 
-![Figure 7](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/documents/advisor-and-team.png)
+![Figure 7](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/Documents/advisor-and-team.png)
 
 *Figure 7. Advisor & Team.*
 
