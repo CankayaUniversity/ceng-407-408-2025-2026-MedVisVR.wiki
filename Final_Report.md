@@ -65,10 +65,11 @@ Alperen Berke Çetinkaya
   - [2.9. Conclusion](#29-conclusion)
 - [3. Conclusion & Future Work](#3-conclusion--future-work)
   - [3.1 Contributions](#31-contributions)
-  - [3.2 Lessons Learned](#32-lessons-learned)
-  - [3.3 Applications](#33-applications)
-  - [3.4 Next Steps](#34-next-steps)
-  - [3.5. Conclusion & Future Work](#35-conclusion--future-work)
+  - [3.2 Application Layer](#32-application-layer)
+  - [3.3 Lessons Learned](#33-lessons-learned)
+  - [3.4 Applications](#34-applications)
+  - [3.5 Next Steps](#35-next-steps)
+  - [3.6. Conclusion & Future Work](#36-conclusion--future-work)
 - [References](#references)
 
 ---
@@ -1036,7 +1037,7 @@ Overall, MedVisVR is a working prototype for accessible, immersive medical visua
 
 The CARVIS project provides a full-stack clinical AI platform that integrates deep learning-based medical image segmentation with an interactive, physician-facing application. The contributions cover two closely coupled layers, the segmentation pipeline and the application layer that shows segmentation results to end users.
 
-### 3.1.1 Segmentation Pipeline
+### Segmentation Pipeline
 
 #### Multi-Organ, Multi-Framework nnUNet Integration
 
@@ -1077,7 +1078,7 @@ Previously, a hardcoded ±3% band was applied to all label types, resulting in s
 
 On Windows systems, where the localization is configured to Turkish, non-ASCII characters are included in the default name of folders (e.g., "Masaüstü" for the Desktop); this causes the NIfTI file writer to silently terminate without providing any feedback. To ensure operation irrespective of the OS localization or OneDrive configuration, a tiered approach was designed: (i) if the path is ASCII-safe, keep it; (ii) otherwise, derive the legacy short path from the system to retrieve the ASCII path; (iii) finally, write the file into the temporary directory and then move it to its destination path.
 
-### 3.1.2 Application Layer
+## 3.2 Application Layer
 
 #### FastAPI REST Backend
 
@@ -1112,11 +1113,11 @@ The VR module makes the following concrete contributions to the wider CARVIS pla
 - **Clinical transfer-function presets with controller toggle:** Three 3D Slicer-derived presets are provided -- CT-Lung, CT-Cardiac3, and CT-Chest-Contrast-Enhanced, encompassing most common clinical scenarios of thoracic CT; specifically, chest, cardiac, and contrast-enhanced thorax CT. Clicking the Quest right-controller B button toggles between each preset in the order of Default → CT-Lung → CT-Cardiac3 → CT-Chest-CE → Default. The toggle uses the New Input System action-binding API with a polling-based XR fallback that keeps the toggle working on devices where action-map activation is deferred.
 - **Quest 3 GPU and shader-stripping countermeasures:** A mobile-target shader optimizer (`Quest3ShaderOptimizer`) reduces the volume sampling rate to 0.65 and disables tricubic filtering on Adreno-class GPUs, maintaining the point of rendering at a higher refresh rate reprojection while still remaining inside the headset thermal envelope. Three runtime-instantiated shaders (the URP volume shader, the slicing-plane shader, and the custom 2D HUD shader) are explicitly registered in the project's Always-Included Shaders list to ensure the build pipeline does not strip them from the build when none of the scene assets reference them at compile time.
 
-## 3.2 Lessons Learned
+## 3.3 Lessons Learned
 
 CARVIS development revealed many engineering and scientific lessons regarding clinical AI systems that are universally applicable to them.
 
-### 3.2.1 Segmentation & Model Integration
+### 3.3.1 Segmentation & Model Integration
 
 - **Lesson 1: Compatibility issues with Framework version is a first class deployment concern.**
   Running nnUNet v1 and nnUNet v2 side-by-side in the same python environment results in quiet import errors and incorrect results. Running one framework per virtual environment, and having them talk through subprocess creates a sane, extendable solution.
@@ -1130,7 +1131,7 @@ CARVIS development revealed many engineering and scientific lessons regarding cl
 - **Lesson 4: Small tumors of liver: a still open issue**
   Liver tumor segmentation (Dice 0.60) was consistently the lowest in performance. Many sub-centimeter lesions were not detected which is a common limitation of present day nnUNet training data rather than an inference pipeline. It emphasizes the importance of having to make people aware of model limitations in generated reports.
 
-### 3.2.2 System Engineering & Deployment
+### 3.3.2 System Engineering & Deployment
 
 - **Lesson 5: Filesystem encoding is an invisible killer in production.**
   OneDrive paths on Turkish-locale Windows systems have non-ASCII characters ("Masaüstü", "Kullanıcılar") that cause SimpleITK NIfTI writer to crash without producing a comprehensible error message. Identifying and avoiding these paths before a data-loss failure can occur is valuable in pragmatic deployment environments.
@@ -1153,11 +1154,11 @@ CARVIS development revealed many engineering and scientific lessons regarding cl
 - **Lesson 11: Sideload-friendly data layouts collapse the patient-rollout cost.**
   A traditional pipeline would necessitate rebuilding and resigning an APK (using a call such as "android.bat -xf android-debug.apk AndroidDebug.apk") for each additional patient case. First resolving NIfTI paths dynamically to the Quest's persistent data directory eliminates this deployment loop, resulting in a single "adb push case.nii.gz", and restart of the application. This is a (relatively) inexpensive engineering change with outsized clinical influence turning the headset from a static-content demo unit into a versatile, per-patient diagnostic that can be refreshed on the order of seconds by any medical professional.
 
-## 3.3 Applications
+## 3.4 Applications
 
 CARVIS is envisioned as an inclusive clinical AI infrastructure platform. The fundamental ability to abstract highly complex goals into practicable units underpins very tangible application cases for clinical practice, medical education, research, and public outreach. We have developed a showcase website (produced using Next.js14, React Three Fiber, and interactive 3-D organ atlas pages) that introduces the platform not only to users of existing installations but also to clinicians, hospital administrators, and researchers seeking an understanding of the platform before installation.
 
-### 3.3.1 Clinical Practice
+### 3.4.1 Clinical Practice
 
 #### Radiology Decision Support
 
@@ -1179,7 +1180,7 @@ As the entire system of CARVIS is based on local hardware without any reliance o
 
 Surgeons also use the Meta Quest 3 client to explore a patient CT or MRI volume in full stereoscopic 3D, move it freely at one-to-one hand scale, and reveal any internal anatomy with a hand manipulated cross-section. When contrasted with review on traditional flat-panel multi-planar reformats, this headset preserves depth perception and supports full bimanual interaction a key advantage in spatially demanding cases such as thoracic and cardiothoracic or craniofacial surgery. Because the volume is loaded from the headset's local storage and the app is independent of network connectivity, the workflow is readily deployable directly in the operating room anteroom or bedside both of which regularly lack reliable cloud network connectivity or an available clinical workstation.
 
-### 3.3.2 Medical Education
+### 3.4.2 Medical Education
 
 #### Interactive Case-Based Learning
 
@@ -1193,7 +1194,7 @@ Confidence intervals and model validation metadata are directly accessible to th
 
 The same Meta Quest 3 app that allows clinical pre-operative planning is also a nearly-free volumetric anatomy lab for medical students and radiology residents, allowing them to load and freely translate and scale any educational CT or MR dataset with their hands, toggle between all three clinically-relevant transfer functions (lung, cardiac, contrast-enhanced soft tissue) at a single button press, and use the cross-section tool to interactively demonstrate the connection between surface anatomy and internal structures. Since each transfer function preset is associated with a standard 3D Slicer clinical convention, the student is given an intuition for the same windowing used in regular practice, though it is reinforced by the headset's stereoscopic depth cues that make volumetric relationships easier to understand than on a flat monitor.
 
-### 3.3.3 Research
+### 3.4.3 Research
 
 #### Batch Cohort Analysis
 
@@ -1203,7 +1204,7 @@ A batch evaluation harness allows large case cohorts to be fed through a stat ge
 
 The modular segmentation architecture also means that new nnUNet checkpoints can easily be added to CARVIS by adding one Python module and registering a new API path. CARVIS becomes a rapid prototyping environment for clinical AI researchers who want to quickly develop and validate new segmentation models.
 
-### 3.3.4 Outreach and Knowledge Translation
+### 3.4.4 Outreach and Knowledge Translation
 
 #### CARVIS Showcase Website
 
@@ -1211,11 +1212,11 @@ The showcase site was created along with the clinical desktop application in ord
 
 There is also a separate page for platform architecture (the technology stack, pipeline summary, system diagram), segmentation execution performance (per-organ Dice results with confidence intervals and all), and a contact page with a feature for contacting the developers through the Resend email API. The pages listed above use content separated into per-organ TypeScript modules in a `content/` directory, so that if a new organ for segmentation is added (e.g., prostate or kidney), only a new content module, and a new path registration are necessary; the render layer does not have to change. This separation of concerns in the website architecture reflects the modular approach of the clinical pipeline as well, so that the pipeline and website evolve in parallel as new disciplines, organs, validations, and releases are achieved.
 
-## 3.4 Next Steps
+## 3.5 Next Steps
 
 The priorities for development presented below have been concluded based on existing system shortcomings, user feedback examples and the overall clinical AI framework.
 
-### 3.4.1 Segmentation Enhancements
+### 3.5.1 Segmentation Enhancements
 
 - **Longitudinal alignment and delta reporting:** automatically co-register serial scans from the same patient and calculate signed volume change and growth-rate estimates between visits.
 - **Broader organ coverage:** to include kidney, prostate, pancreas and colon, add segmentation modules for them with the existing MSD and nnUNet benchmark datasets.
@@ -1223,7 +1224,7 @@ The priorities for development presented below have been concluded based on exis
 - **Uncertainty visualization:** show the per-voxel uncertainty as a heat map overlay in the 3D viewer so clinicians can find out spatially where model is most uncertain.
 - **More extensive validation:** validate the model on a larger validation cohort than the n=5 (brain) and n=13 (lung) cases, providing a statistically reliable (Dice) estimate, preferably by tumor grade size, and MRI protocol.
 
-### 3.4.2 Application Enhancements
+### 3.5.2 Application Enhancements
 
 - **Native DICOM viewer integration** the pipeline at present is NIfTI based. Native DICOM series viewer, can remove the conversion process for the hospital borne studies.
 - **PACS / HL7 FHIR communications:** connection to hospital PACS systems through DICOM SR or HL7 FHIR diagnostic report resources would enable the CARVIS findings to be included in the electronic health record.
@@ -1234,20 +1235,20 @@ The priorities for development presented below have been concluded based on exis
 - **Multi-volume and segmentation overlay in VR:** Currently, the Quest 3 client only displays one grayscale volume at a time. It would be nice if the output mask of the segmentation pipeline could be visualized as a color overlay (using per-label opacity controls) over the source volume(s), providing surgical teams an opportunity to view the structures the AI detected in 3D stereoscopically, pre-operatively.
 - **Bimanual volume scaling:** the current Quest 3 volume client loads each volume scaled to a fixed largest-edge size; it supports translation/rotation via single hand grab. a bimanual pinch-to-scale gesture - a combined two-hands grab that scale the volume linearly based on the inter-hands distance - might allow surgeons to zoom in on small lesions for fine-grained inspection or pull back for an overview of full anatomy within the immersive view without reaching out and grabbing a menu.
 
-### 3.4.3 Validation & Regulatory
+### 3.5.3 Validation & Regulatory
 
 - **Prospective clinical study:** a reader study will measure the time-to-report, measurement reproducibility, and diagnostic confidence of radiologists with and without CARVIS assistance.
 - **Ethics and data governance framework:** for clinical deployment, an approved IRB data de-identification plan, de-identification process and model governance documentation in accordance with the applicable MDD regulations (EU MDR, FDA SaMD guidance).
 
-## 3.5. Conclusion & Future Work
+## 3.6. Conclusion & Future Work
 
-### 3.5.1 Summary
+### 3.6.1 Summary
 
 CARVIS is an end-to-end clinical AI system that extends the cutting edge of deep learning segmentation with a ready-for-deployment clinician-facing app. From an initial raw NIfTI upload all the way to receiving a fully structured radiology report with Dice-validated confidence intervals and atlas-based anatomic localization, the entire pipeline runs on an entirely offline workstation, accessible without the reliance on the cloud or high end DevOps skillsets. A related demo website (interactive 3D organ atlas pages, modality-specific performance tables, modular Next.js app architecture) invites clinicians and evaluators to dabble in the system before deploying it for themselves.
 
 The system supports 3 anatomical targets: brain tumors (BraTS sub-regions), liver with tumors, and lung tumors with all 3 validation on public benchmark datasets; the application layer pairs these models with an intent-driven Q&A engine, a guardrail-protected report composition, and a one-click deployment stack that reduces the clinical adoption barrier. In tandem with this analytic/report pipeline, the Meta Quest 3 client wraps the same volumes for stereoscopic, hand-driven inspection on an offline headset, linking the platform from raw image to written report to immersive surgical pre-review.
 
-### 3.5.2 Broader Impact
+### 3.6.2 Broader Impact
 
 The long term benefits of the proposed CARVIS system transcend the speed advantages of a computer. The designed system, by consistently and reliably providing quantitative, reproducible measurements offers to help hospital staff regarding one of the widely persisting problems of medical imaging of patients - inter-observer variability. It has been established by research that radiologists' manual measurements of tumor volume exhibit large inter- and intra-observer variation and the proposed computerized segmentation with known quantified uncertainty establishes a more trustworthy reference point for treatment response.
 
@@ -1257,13 +1258,13 @@ In Resource-Limited Settings, such as regional hospitals, mobile imaging centers
 
 This Meta Quest 3 client, the companion to this piece, further extends this democratization argument from analytic AI into immersive space visualization. Volumetric preoperative review has been limited traditionally to dedicated (or cloud subscription operated) surgical-planning workstations and platforms costing tens of thousands of dollars a seat, limiting primary use to tertiary academic centers. A consumer grade standalone headset with a sideloadable APK drops that cost by roughly two orders of magnitude, removes the cloud dependence, and removes the specialized PC workstations, while the same device can serve as a stereoscopic anatomy laboratory for trainees, collapsing immersive 3D from the acquisition to a flagship-only feature to something that a regional hospital, a residency program in a low-income country, or a combat support hospital can use routinely.
 
-### 3.5.3 AI as a Copilot, Not a Replacement
+### 3.6.3 AI as a Copilot, Not a Replacement
 
 Guiding principles of the CARVIS design are that the system should never replace, but always assist the clinician. To that end, at several levels in the design, these principles are invoked. The guardrails module prevents forbidden diagnostic phrases, while all quantitative measurements are issued with a Dice-verified measure of uncertainty. Structured reports must include a 'Limitations' section and a warning about clinical correlations. Confidence labels (High / Moderate / Low) present a barrier-free, automatic presentation of segmentation confidence without necessitating the user understands Dice.
 
 This policy isn't just a regulatory measure; it is a recognition-based understanding that almost all of today's deep learning approaches, including nnUNet, will sometimes give a failure mode unintuisvely to a non-expert end-user. Open communication of uncertainty is how this device is earned, not taken for granted.
 
-### 3.5.4 Future Vision
+### 3.6.4 Future Vision
 
 In the short term, the most valuable features would be the Longitudinal Delta reporting, the PACS connectivity, and a larger organ coverage library. These features would enable CARVIS to evolve from a stand-alone case analysis application into an integrated "module" of the clinical image viewing workflow that could also be used for multi-visit oncology monitoring using the existing hospital IT systems. The Quest 3 client would benefit most from bimanual pinch-to-scale, runtime overlay of the source volume's segmentation mask, and a wrist-anchored hand-menu for transfer-function and case selection, essentially making the headset a self-contained pre-operative inspection station that would provide the AI results on-demand, across all three dimensions, in stereo 3D.
 
@@ -1271,7 +1272,7 @@ In the medium term, a prospective reader study will be required to quantify the 
 
 Long term, this modular structure enables CARVIS to provide the infrastructure of a larger clinical AI ecosystem. Incremental inclusion of new imaging modalities (CT angiography, PET/CT), anatomies, and analytical functionality (radiomics feature extraction, treatment response prediction) becomes straightforward by adapting the pre-existing modules, rather than forcing a reworking of the platform. As LLM technology advances, and as local hardware optimization improves, Q&A and report generation modules stand to benefit and further narrow the gulf between automated analysis and the clinical report written by skilled radiologists today. The Color Passthrough feature of Quest 3 provides a tantalizing gateway toward true mixed-reality utilization within the operating room once the segmented volume is registered to the real patient, it can be visualized on location; and when combined with Meta XR co-presence, the same platform can facilitate remote tumor boards and surgical rehearsals in a shared three-dimensional environment.
 
-### 3.5.5 Closing Remarks
+### 3.6.5 Closing Remarks
 
 The work at CARVIS illustrates that it is possible for a relatively small, tightly focused team to develop a clinically relevant, technically sound AI system by designing systems transparently, with modularity and end-user needs in mind. Documented contributions here validated segmentation pipelines, PCA measurement, atlas based localization, dice derived uncertainty and a guardrail enforced app stack all bring the discipline closer to trustworthy AI tools that refine rather than distort clinical judgment.
 
