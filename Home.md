@@ -76,7 +76,6 @@ The Carvis workflow connects seven modular components — from raw medical scan 
 | Literature & Related Work | [Open](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/wiki/1.-Literature-Review) | [Download](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Ceng407_Literature_Review.pdf) |
 | Dataset Description & Preprocessing | [Open](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/wiki/2.-Dataset-Description-&-Preprocessing) | [Download](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Dataset_Description_%26_Preprocessing_MedVisVR.pdf) |
 | Methodology | [Open](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/wiki/3.-Methodology) | [Download](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Ceng407_Methodology_Report.pdf) |
-| Final Report | — | [Download](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Final_report.pdf) |
 | 408 Final Report | [Open](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/wiki/Final_Report) | [Download](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/408_final_report.pdf) |
 | Poster | [Open](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/wiki/Poster) | [Download](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Ceng408_Poster.pdf) |
 
