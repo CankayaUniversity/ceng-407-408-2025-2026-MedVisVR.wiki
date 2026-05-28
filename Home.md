@@ -70,7 +70,6 @@ The Carvis workflow connects seven modular components — from raw medical scan 
 ---
 
 ## Documents
-
 | Document | Wiki Page | PDF |
 | :--- | :---: | :---: |
 | Literature & Related Work | [Open](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/wiki/1.-Literature-Review) | [Download](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Ceng407_Literature_Review.pdf) |
@@ -78,8 +77,8 @@ The Carvis workflow connects seven modular components — from raw medical scan 
 | Methodology | [Open](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/wiki/3.-Methodology) | [Download](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Ceng407_Methodology_Report.pdf) |
 | 408 Final Report | [Open](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/wiki/Final_Report) | [Download](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/408_final_report.pdf) |
 | Poster | [Open](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/wiki/Poster) | [Download](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/Ceng408_Poster.pdf) |
-
----
+| CARVIS Presentation | [Open](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/wiki/Ceng407%E2%80%90408-Presentation-CARVIS) | [Download](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/408_CARVIS.pdf) |
+| YouTube Video Demo | [Open](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/wiki/Youtube-Video-Demo) | — |
 
 ### Advisor
 
