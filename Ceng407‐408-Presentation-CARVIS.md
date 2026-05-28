@@ -1,25 +1,3 @@
-## CARVIS Wiki
+## CARVIS
 
-**General**
-- [[Home]]
-- [[Project Overview|Project-Overview]]
-- [[Team|Team]]
-
-**Documents**
-- [[Project Presentation|408-Presentation]]
-- [[Thesis|Thesis]]
-- [[Requirements|Requirements]]
-
-**Technical**
-- [[Architecture|Architecture]]
-- [[Volume Rendering|Volume-Rendering]]
-- [[Segmentation (nnU-Net)|Segmentation]]
-- [[LLM Report Generation|LLM-Report]]
-- [[Quest 3 Build|Quest-Build]]
-
-**Setup**
-- [[Setup & Installation|Setup]]
-- [[Usage|Usage]]
-
----
-[GitHub Repo](https://github.com/USERNAME/REPO)
+- [Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-MedVisVR/blob/Documents/408_CARVIS.pdf)
